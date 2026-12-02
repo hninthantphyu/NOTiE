@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home-NOTiE</title>
+    <link rel="stylesheet" href="home-style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="nav">
+            <div class="icon">
+                <h2 class="logo">NOTiE</h2>
+            </div>
+ 
+            <div class="search">
+                <input class="srch" type="search" placeholder="Type to Search">
+                <button class="btn" type="submit">Search</button>
+            </div>
+ 
+            <div class="menu">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="#">INSTRUMENTS</a></li>
+                    <li><a href="tips.html">TIPS</a></li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="aboutus.html">ABOUT</a></li>
+                    <li><a href="feedback.html">FEEDBACK</a></li>
+                    <li><a href="help.html">HELP</a></li>
+                </ul>
+            </div>
+        </div>
+ 
+        <div class="content">
+            <h1>GEAR UP AT NOTiE!</h1>
+            <p class="par">Here, practice tips, instruments, <br>
+            and everyday essentials like picks and capos in one place? Are you<br>
+            totally a beginner or just want to wander around? Because your next session starts here!<br><big>IN NOTiE!</big></p>
+ 
+            <button class="cn"><a href="shop.html">SHOP & EXPLORE</a></button>
+        </div>
+    </div>
+ 
+    <section class="features">
+        <h2>What you can do :</h2>
+ 
+        <div class="cards">
+ 
+        <div class="card">
+            <h3>Shop Instruments & Gear</h3>
+            <p>Explore and shop instruments plus everyday essentials like capos, picks, and your gear setup needs.</p>
+        </div>
+ 
+        <div class="card">
+            <h3>Tips & How-Tos</h3>
+            <p>Browse tips and how-tos on topics such as how to clean your instruments or how to start a new instrument.</p>
+        </div>
+ 
+        <div class="card">
+            <h3>Advice</h3>
+            <p>Check out advice made especially for beginners and newbies .</p>
+        </div>
+        </div>
+    </section>
+ 
+    <footer class="footer">
+        <div class="footer-content">
+        <div class="footer-brand">
+            <h2 class="logo">NOTiE</h2>
+            <p>Your studio hub for instruments, beginner tips and practice gear.</p>
+        </div>
+ 
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#">INSTRUMENTS</a></li>
+                <li><a href="ti">TIPS</a></li>
+                <li><a href="shop.html">SHOP</a></li>
+                <li><a href="aboutus.html">ABOUT</a></li>
+                <li><a href="feedback.html">FEEDBACK</a></li>
+                <li><a href="help.html">HELP</a></li>
+            </ul>
+        </div>
+ 
+        <div class="footer-contact">
+            <h3>Connect</h3>
+            <p>Email: support@notie.com</p>
+            <div class="footer-socials">
+                <a href="#">YouTube</a>
+                <a href="#">Instagram</a>
+                <a href="#">TikToK</a>
+            </div>
+        </div>
+        </div>
+ 
+        <div class="footer-bottom">
+            <p>&copy; 2026 NOTiE. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+ 
+That is the code for home page in the html file ( index.html)
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+.main{
+    width: 100%;
+    min-height: 100vh;
+    background:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.7) 72%, #542601 100%), url(bg.png);
+    background-position: center;
+    background-size: cover;    
+}
+ 
+.nav {
+    width: 100%;
+    height: 75px;
+    padding: 0 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ 
+.logo {
+    color: rgb(255, 123, 0);
+    font-size: 36px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+   
+}
+ 
+.logo:hover{
+    font-size: 45px;
+}
+ 
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    list-style: none;
+}
+ 
+.menu ul li {
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ 
+.menu ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+ 
+.menu ul li a:hover {
+    color: rgb(255, 123, 0);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+ 
+.search{
+    display: flex;
+    align-items: center;
+}
+ 
+.srch{
+    width: 240px;
+    height: 38px;
+    background-color: rgba(15, 18, 22, 0.75);
+    border: 1px solid #d46a1e;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+    padding: 0 14px;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+.srch::placeholder{
+    color: #8a8f98;
+    font-size: 16px;
+}
+ 
+.btn{
+    width: 90px;
+    height: 38px;
+    background: #ff7b00;
+    border: 1px solid #ff7b00;
+    border-radius: 0 6px 6px 0;
+    color: #ffd599;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+ 
+.btn:hover{
+    background: #e66e00;
+    border-color: #e66e00;
+}
+ 
+.content{
+    width: 1200px;
+    max-width: 90%;
+    height: auto;
+    margin: auto;
+    color: #ffffff;
+    position: relative;
+    text-align: center;
+}
+ 
+.content h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    margin-top: 9%;
+    letter-spacing: 2px;
+    line-height: 1.15;
+}
+ 
+.content .par{
+    padding-bottom: 25px;
+    padding-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 1px;
+    line-height: 30px;
+    font-size: 16px;
+    color: #f0f0f0;
+}
+ 
+.content .cn{
+    width: 185px;
+    height: 44px;
+    background: rgb(255, 123, 0);
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+ 
+.content .cn a{
+    color: #ffffff;
+    text-decoration: none;
+}
+ 
+.content .cn:hover{
+    background-color: #ffffff;
+}
+ 
+.content .cn:hover a{
+    color: rgb(255, 123, 0);
+}
+ 
+.features{
+    background-color: #542601;
+    color: #ffffff;
+    padding: 60px 40px 90px;
+    text-align: center;
+}
+ 
+.features h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 38px;
+    margin-bottom: 45px;
+    letter-spacing: 1px;
+}
+ 
+.cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+.card{
+    width: 270px;
+    min-height: 270px;
+    padding: 28px 22px;
+    background-color: #6a3102;
+    border-radius: 14px;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.85), 0 0 18px rgba(255, 123, 0, 0.16);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+    transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+ 
+.card:hover{
+    transform: translateY(-8px);
+    background-color: #ffb366;
+    color: #1c0d02;
+}
+ 
+.card:hover h3,
+.card:hover p {
+    color: #1c0d02;
+}
+ 
+footer{
+    background-color: #1c0d02;
+    color: #fff3e6;
+    border-top: 1px solid rgba(255, 179, 102, 0.25);
+    padding: 55px 75px 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+ 
+.footer-brand{
+    max-width: 300px;
+}
+ 
+.footer-brand p{
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #e6ccb2;
+}
+ 
+.footer-links h3,
+.footer-contact h3{
+    color: #ffb366;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+ 
+.footer-links ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+ 
+.footer-links ul li a,
+.footer-socials a{
+    color: #fff3e6;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2 ease;
+}
+ 
+.footer-links ul li a:hover
+.footer-socials a:hover{
+    color: #ffb366;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+ 
+.footer-contact p{
+    font-size: 14px;
+    color: #e6ccb2;
+    margin-bottom: 12px;
+}
+ 
+.footer-socials{
+    display: flex;
+    gap: 18px;
+}
+ 
+.footer-bottom{
+    border-top: 1px solid rgba(255, 179, 102, 0.15);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #cfa982;
+}
+ 
+ 
